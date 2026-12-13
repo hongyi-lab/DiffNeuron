@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy
+scipy
+scikit-learn
+pillow
+open_clip_torch
+timm
+# Table 10 baselines (see analysis/latency/time_baselines.py)
+opencv-python
+faiss-cpu
+segment-anything
